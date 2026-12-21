@@ -1,0 +1,12 @@
+#t3lmt ana end="" ;kat7n9sx str w sep katbdl lfraa
+print("=" * 20)
+print("                   carte d'identité")
+print("=" * 20)
+print()
+print("name ","yahya", sep=" ")
+print("age ","2026 - 2010", sep=" ")
+print("from ","morroco", sep=" ")
+print("=" * 20)
+print("hobbies","programming","football","playing games", sep=" <> ")
+print("currently learning","",sep=":",end=" ")
+print("pythoooon", sep="<>")
